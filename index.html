@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#102a2a">
+  <meta name="robots" content="noindex, nofollow">
   <title>Hackathon 100 | Batam</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -35,8 +36,8 @@
       <div class="section-heading"><p class="eyebrow">The practical magic</p><h2>Split the bill, not the vibe.</h2><p>Demo-only calculator. No payments, bank details, or accounts.</p></div>
       <div class="splitter-card">
         <div class="split-grid">
-          <div><label for="person">Add a participant</label><div class="inline"><input id="person" placeholder="e.g. Jazli"><button id="add-person" class="button small">Add</button></div><div id="people" class="chips"></div></div>
-          <div><label for="expense">Record an expense</label><input id="expense" placeholder="Dinner · 120"><div class="inline"><select id="payer"></select><button id="add-expense" class="button small">Add expense</button></div></div>
+          <form id="person-form"><label for="person">Add a participant</label><div class="inline"><input id="person" maxlength="60" placeholder="e.g. Jazli" autocomplete="off"><button class="button small" type="submit">Add</button></div><div id="people" class="chips" aria-label="Participants"></div></form>
+          <form id="expense-form"><label for="expense">Record an expense</label><input id="expense" maxlength="100" placeholder="Dinner · 120" autocomplete="off" aria-describedby="expense-help"><p id="expense-help" class="field-help">Use a description, then · or comma, then an amount.</p><div class="inline"><select id="payer" aria-label="Paid by"></select><button class="button small" type="submit">Add expense</button></div></form>
         </div>
         <div id="balances" class="balances"><p class="muted">Add participants and expenses to see who owes whom.</p></div>
       </div>
