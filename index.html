@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a2a">
+  <title>Hackathon 100 | Batam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav><span class="brand">⚒ PAL / 100</span><span class="status">3 days · 2 nights · Batam</span></nav>
+    <div class="hero-copy">
+      <p class="eyebrow">A build retreat for a builder</p>
+      <h1>100 hacks.<br><em>One unforgettable trip.</em></h1>
+      <p class="lede">A focused, flavourful weekend to celebrate Sayyid’s 100th hackathon — with good people, useful builds, and a few side quests.</p>
+      <a class="button" href="#itinerary">Explore the itinerary ↓</a>
+    </div>
+    <div class="hero-stamp">HACK<br><strong>100</strong></div>
+  </header>
+
+  <main>
+    <section class="quickfacts" aria-label="Trip facts">
+      <div><span>BASE</span><strong>Nagoya / Harbour Bay</strong></div>
+      <div><span>LEAD</span><strong>Allan · proposed</strong></div>
+      <div><span>MOOD</span><strong>Build · Eat · Celebrate</strong></div>
+    </section>
+
+    <section id="itinerary" class="section">
+      <div class="section-heading"><p class="eyebrow">The main quest</p><h2>Three days, one big milestone.</h2></div>
+      <div id="days" class="days"></div>
+    </section>
+
+    <section class="section split-section" id="splitter">
+      <div class="section-heading"><p class="eyebrow">The practical magic</p><h2>Split the bill, not the vibe.</h2><p>Demo-only calculator. No payments, bank details, or accounts.</p></div>
+      <div class="splitter-card">
+        <div class="split-grid">
+          <div><label for="person">Add a participant</label><div class="inline"><input id="person" placeholder="e.g. Jazli"><button id="add-person" class="button small">Add</button></div><div id="people" class="chips"></div></div>
+          <div><label for="expense">Record an expense</label><input id="expense" placeholder="Dinner · 120"><div class="inline"><select id="payer"></select><button id="add-expense" class="button small">Add expense</button></div></div>
+        </div>
+        <div id="balances" class="balances"><p class="muted">Add participants and expenses to see who owes whom.</p></div>
+      </div>
+    </section>
+
+    <section class="section two-col">
+      <div><p class="eyebrow">Pack the essentials</p><h2>Trip checklist</h2><div id="checklist" class="task-list"></div></div>
+      <div><p class="eyebrow">Optional side quests</p><h2>Make it memorable</h2><div id="bucketlist" class="task-list"></div></div>
+    </section>
+  </main>
+  <footer><span>HACKATHON 100 · BATAM</span><span>Useful beats fancy.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
